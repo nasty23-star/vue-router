@@ -2,7 +2,7 @@
 
 <VueMasteryLogoLink></VueMasteryLogoLink>
 
-## Пакетные менеджеры %{#Package-managers}%
+## Пакетные менеджеры %{#package-managers}%
 
 Если у вас уже есть проект, использующий менеджер пакетов JavaScript, вы можете установить Vue Router из реестра npm:
 
@@ -22,10 +22,6 @@ pnpm add vue-router
 
 ```bash [bun]
 bun add vue-router
-```
-
-```bash [deno]
-deno add vue-router
 ```
 
 :::
