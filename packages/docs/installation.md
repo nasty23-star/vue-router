@@ -24,10 +24,6 @@ pnpm add vue-router
 bun add vue-router
 ```
 
-```bash [deno]
-deno add vue-router
-```
-
 :::
 
 Если вы начинаете новый проект, вам может быть удобнее воспользоваться инструментом для создания структуры проекта [create-vue](https://github.com/vuejs/create-vue), который создает проект на основе Vite с возможностью включения Vue Router:
@@ -105,4 +101,5 @@ Vue Router поддерживает как сборки в формате **_ES-
   // ...
 </script>
 ```
+
 Соответствующая продакшен-сборка Vue Router называется `vue-router.global.prod.js`.
